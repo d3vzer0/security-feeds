@@ -1,7 +1,7 @@
 [
     {
         "name": "DLT Releases",
-        "type": "rss",
+        "type": "atom",
         "category": "github_releases",
         "tags": [
             "tools",
@@ -67,7 +67,7 @@
     },
     {
         "name": "Schneider On Security",
-        "type": "rss",
+        "type": "atom",
         "category": "security_news",
         "tags": [
             "blog"
@@ -377,7 +377,7 @@
     },
     {
         "name": "0xdf hacks stuff",
-        "type": "rss",
+        "type": "atom",
         "category": "vulnerability_research",
         "tags": [
             "vulnerability-research",
@@ -400,7 +400,7 @@
     },
     {
         "name": "Alexander Popov",
-        "type": "rss",
+        "type": "atom",
         "category": "security_tools",
         "tags": [
             "tools",
@@ -487,7 +487,7 @@
     },
     {
         "name": "BadOption.eu",
-        "type": "rss",
+        "type": "atom",
         "category": "vulnerability_research",
         "tags": [
             "vulnerability-research",
@@ -499,7 +499,7 @@
     },
     {
         "name": "Binary Ninja",
-        "type": "rss",
+        "type": "atom",
         "category": "vulnerability_research",
         "tags": [
             "vulnerability-research",
@@ -538,7 +538,7 @@
     },
     {
         "name": "Bad Sector Labs Blog",
-        "type": "rss",
+        "type": "atom",
         "category": "vulnerability_research",
         "tags": [
             "vulnerability-research",
@@ -550,7 +550,7 @@
     },
     {
         "name": "Chromium Blog",
-        "type": "rss",
+        "type": "atom",
         "category": "vulnerability_research",
         "tags": [
             "vulnerability-research",
@@ -614,7 +614,7 @@
     },
     {
         "name": "Doyensec's Blog",
-        "type": "rss",
+        "type": "atom",
         "category": "vulnerability_research",
         "tags": [
             "vulnerability-research",
@@ -713,7 +713,7 @@
     },
     {
         "name": "Quarkslab's blog",
-        "type": "rss",
+        "type": "atom",
         "category": "vulnerability_research",
         "tags": [
             "vulnerability-research",
@@ -737,7 +737,7 @@
     },
     {
         "name": "SySS Tech Blog",
-        "type": "rss",
+        "type": "atom",
         "category": "vulnerability_research",
         "tags": [
             "vulnerability-research",
@@ -785,7 +785,7 @@
     },
     {
         "name": "Washi",
-        "type": "rss",
+        "type": "atom",
         "category": "vulnerability_research",
         "tags": [
             "vulnerability-research",
@@ -857,7 +857,7 @@
     },
     {
         "name": "bugs.xdavidhu.me",
-        "type": "rss",
+        "type": "atom",
         "category": "vulnerability_research",
         "tags": [
             "vulnerability-research",
@@ -893,7 +893,7 @@
     },
     {
         "name": "Le Bron Does Security?",
-        "type": "rss",
+        "type": "atom",
         "category": "vulnerability_research",
         "tags": [
             "vulnerability-research",
@@ -943,7 +943,7 @@
     },
     {
         "name": "clearbluejar",
-        "type": "rss",
+        "type": "atom",
         "category": "security_tools",
         "tags": [
             "tools",
@@ -1015,7 +1015,7 @@
     },
     {
         "name": "Connor McGarr's Blog",
-        "type": "rss",
+        "type": "atom",
         "category": "security_tools",
         "tags": [
             "tools",
@@ -1039,7 +1039,7 @@
     },
     {
         "name": "Changes for RFC3442",
-        "type": "rss",
+        "type": "atom",
         "category": "vulnerability_research",
         "tags": [
             "vulnerability-research",
@@ -1051,7 +1051,7 @@
     },
     {
         "name": "DAY[0]",
-        "type": "rss",
+        "type": "atom",
         "category": "vulnerability_research",
         "tags": [
             "vulnerability-research",
@@ -1112,7 +1112,7 @@
     },
     {
         "name": "Eaton Works Feed",
-        "type": "rss",
+        "type": "atom",
         "category": "vulnerability_research",
         "tags": [
             "vulnerability-research",
@@ -1208,7 +1208,7 @@
     },
     {
         "name": "Frida - A world-class dynamic instrumentation toolkit",
-        "type": "rss",
+        "type": "atom",
         "category": "security_tools",
         "tags": [
             "tools",
@@ -1220,7 +1220,7 @@
     },
     {
         "name": "Pelican - A Python Static Site Generator",
-        "type": "rss",
+        "type": "atom",
         "category": "security_tools",
         "tags": [
             "tools",
@@ -1231,7 +1231,7 @@
     },
     {
         "name": "Culbert Report",
-        "type": "rss",
+        "type": "atom",
         "category": "vulnerability_research",
         "tags": [
             "vulnerability-research",
@@ -1243,7 +1243,7 @@
     },
     {
         "name": "Ludus releases",
-        "type": "rss",
+        "type": "atom",
         "category": "security_tools",
         "tags": [
             "tools",
@@ -1254,7 +1254,7 @@
     },
     {
         "name": "The Go Blog",
-        "type": "rss",
+        "type": "atom",
         "category": "vulnerability_research",
         "tags": [
             "vulnerability-research",
@@ -1327,7 +1327,7 @@
     },
     {
         "name": "Zhongquan Li's blogs",
-        "type": "rss",
+        "type": "atom",
         "category": "vulnerability_research",
         "tags": [
             "vulnerability-research",
@@ -1363,7 +1363,7 @@
     },
     {
         "name": "itm4n's blog",
-        "type": "rss",
+        "type": "atom",
         "category": "security_tools",
         "tags": [
             "tools",
@@ -1398,7 +1398,7 @@
     },
     {
         "name": "Mickey's Blogs",
-        "type": "rss",
+        "type": "atom",
         "category": "security_tools",
         "tags": [
             "tools",
@@ -1445,7 +1445,7 @@
     },
     {
         "name": "maia blog",
-        "type": "rss",
+        "type": "atom",
         "category": "vulnerability_research",
         "tags": [
             "vulnerability-research",
@@ -1457,7 +1457,7 @@
     },
     {
         "name": "malacupa.com",
-        "type": "rss",
+        "type": "atom",
         "category": "vulnerability_research",
         "tags": [
             "vulnerability-research",
@@ -1469,7 +1469,7 @@
     },
     {
         "name": "MALoney (It's in the name)",
-        "type": "rss",
+        "type": "atom",
         "category": "malware",
         "tags": [
             "malware",
@@ -1481,7 +1481,7 @@
     },
     {
         "name": "Mayfly",
-        "type": "rss",
+        "type": "atom",
         "category": "security_tools",
         "tags": [
             "tools",
@@ -1650,7 +1650,7 @@
     },
     {
         "name": "OpenTofu Blog",
-        "type": "rss",
+        "type": "atom",
         "category": "vulnerability_research",
         "tags": [
             "vulnerability-research",
@@ -1700,7 +1700,7 @@
     },
     {
         "name": "Paged Out! Magazine",
-        "type": "rss",
+        "type": "atom",
         "category": "vulnerability_research",
         "tags": [
             "vulnerability-research",
@@ -1737,7 +1737,7 @@
     },
     {
         "name": "Peter Gabaldon",
-        "type": "rss",
+        "type": "atom",
         "category": "vulnerability_research",
         "tags": [
             "vulnerability-research",
@@ -1760,7 +1760,7 @@
     },
     {
         "name": "Podman Desktop Blog",
-        "type": "rss",
+        "type": "atom",
         "category": "vulnerability_research",
         "tags": [
             "vulnerability-research",
@@ -1784,7 +1784,7 @@
     },
     {
         "name": "Raesene's Ramblings",
-        "type": "rss",
+        "type": "atom",
         "category": "security_tools",
         "tags": [
             "tools",
@@ -1843,7 +1843,7 @@
     },
     {
         "name": "OALABS Research",
-        "type": "rss",
+        "type": "atom",
         "category": "vulnerability_research",
         "tags": [
             "vulnerability-research",
@@ -1893,7 +1893,7 @@
     },
     {
         "name": "Sansec - experts in eCommerce security",
-        "type": "rss",
+        "type": "atom",
         "category": "malware",
         "tags": [
             "malware",
@@ -1929,7 +1929,7 @@
     },
     {
         "name": "secret club",
-        "type": "rss",
+        "type": "atom",
         "category": "vulnerability_research",
         "tags": [
             "vulnerability-research",
@@ -2001,7 +2001,7 @@
     },
     {
         "name": "simondotsh's infosec blog",
-        "type": "rss",
+        "type": "atom",
         "category": "vulnerability_research",
         "tags": [
             "vulnerability-research",
@@ -2061,7 +2061,7 @@
     },
     {
         "name": "Taggart Tech",
-        "type": "rss",
+        "type": "atom",
         "category": "vulnerability_research",
         "tags": [
             "vulnerability-research",
@@ -2121,7 +2121,7 @@
     },
     {
         "name": "tweak Blog",
-        "type": "rss",
+        "type": "atom",
         "category": "vulnerability_research",
         "tags": [
             "vulnerability-research",
@@ -2169,7 +2169,7 @@
     },
     {
         "name": "Worth Doing Badly",
-        "type": "rss",
+        "type": "atom",
         "category": "vulnerability_research",
         "tags": [
             "vulnerability-research",
@@ -2181,7 +2181,7 @@
     },
     {
         "name": "AccidentalRebel.com",
-        "type": "rss",
+        "type": "atom",
         "category": "vulnerability_research",
         "tags": [
             "vulnerability-research",
@@ -2268,7 +2268,7 @@
     },
     {
         "name": "evilsocket",
-        "type": "rss",
+        "type": "atom",
         "category": "vulnerability_research",
         "tags": [
             "vulnerability-research",
