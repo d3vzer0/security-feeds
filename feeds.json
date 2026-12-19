@@ -664,18 +664,6 @@
         "has_content": true
     },
     {
-        "name": "SySS Tech Blog",
-        "type": "atom",
-        "category": "vulnerability_research",
-        "tags": [
-            "vulnerability-research",
-            "research",
-            "blog"
-        ],
-        "src": "https://blog.syss.com/feed",
-        "has_content": true
-    },
-    {
         "name": "Cisco Talos Blog",
         "type": "rss",
         "category": "malware",
