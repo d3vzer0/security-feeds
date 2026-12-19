@@ -56,16 +56,6 @@
         "has_content": true
     },
     {
-        "name": "PacketStorm Headlines",
-        "type": "rss",
-        "category": "security_news",
-        "tags": [
-            "headlines"
-        ],
-        "src": "http://packetstormsecurity.org/headlines.xml",
-        "has_content": true
-    },
-    {
         "name": "Schneider On Security",
         "type": "atom",
         "category": "security_news",
@@ -121,7 +111,7 @@
         "has_content": true
     },
     {
-        "name": "Mandiant",
+        "name": "Google Threat Intelligence",
         "type": "rss",
         "category": "security_news",
         "tags": [
@@ -130,7 +120,7 @@
             "threatactors",
             "vulnerabilities"
         ],
-        "src": "https://www.mandiant.com/resources/blog/rss.xml",
+        "src": "https://feeds.feedburner.com/threatintelligence/pvexyqv7v0v",
         "has_content": true
     },
     {
@@ -292,18 +282,6 @@
         "has_content": true
     },
     {
-        "name": "Hack The Box - Red Team",
-        "type": "rss",
-        "category": "red_team",
-        "tags": [
-            "red-team",
-            "offensive-security",
-            "blog"
-        ],
-        "src": "https://www.hackthebox.com/rss/blog/red-teaming",
-        "has_content": true
-    },
-    {
         "name": "PortSwigger Research",
         "type": "rss",
         "category": "vulnerability_research",
@@ -407,19 +385,6 @@
             "blog"
         ],
         "src": "https://a13xp0p0v.github.io/feed.xml",
-        "has_content": true
-    },
-    {
-        "name": "Ackee Blockchain",
-        "type": "rss",
-        "category": "vulnerability_research",
-        "tags": [
-            "vulnerability-research",
-            "research",
-            "blog",
-            "blockchain"
-        ],
-        "src": "https://ackee.xyz/blog/feed/",
         "has_content": true
     },
     {
@@ -562,19 +527,6 @@
         "has_content": true
     },
     {
-        "name": "The Cloudflare Blog",
-        "type": "rss",
-        "category": "vulnerability_research",
-        "tags": [
-            "vulnerability-research",
-            "research",
-            "vendor",
-            "cloud"
-        ],
-        "src": "https://blog.cloudflare.com/introducing-har-sanitizer-secure-har-sharing/rss",
-        "has_content": true
-    },
-    {
         "name": "A Few Thoughts on Cryptographic Engineering",
         "type": "rss",
         "category": "vulnerability_research",
@@ -638,18 +590,6 @@
         "has_content": true
     },
     {
-        "name": "Fox-IT International blog",
-        "type": "rss",
-        "category": "vulnerability_research",
-        "tags": [
-            "vulnerability-research",
-            "research",
-            "blog"
-        ],
-        "src": "https://blog.fox-it.com/feed/",
-        "has_content": true
-    },
-    {
         "name": "Include Security Research Blog",
         "type": "rss",
         "category": "vulnerability_research",
@@ -684,18 +624,6 @@
             "blog"
         ],
         "src": "https://blog.openthreatresearch.com/rss/",
-        "has_content": true
-    },
-    {
-        "name": "Pwned Labs Blog",
-        "type": "rss",
-        "category": "vulnerability_research",
-        "tags": [
-            "vulnerability-research",
-            "research",
-            "blog"
-        ],
-        "src": "https://blog.pwnedlabs.io/rss.xml",
         "has_content": true
     },
     {
@@ -2081,18 +2009,6 @@
             "blog"
         ],
         "src": "https://thalpius.com/feed/",
-        "has_content": true
-    },
-    {
-        "name": "The Contractor",
-        "type": "rss",
-        "category": "vulnerability_research",
-        "tags": [
-            "vulnerability-research",
-            "research",
-            "blog"
-        ],
-        "src": "https://thecontractor.io/rss/",
         "has_content": true
     },
     {
