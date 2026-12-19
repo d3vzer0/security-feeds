@@ -1311,18 +1311,6 @@
         "has_content": true
     },
     {
-        "name": "Cognisys Group Labs",
-        "type": "rss",
-        "category": "vulnerability_research",
-        "tags": [
-            "vulnerability-research",
-            "research",
-            "blog"
-        ],
-        "src": "https://labs.cognisys.group/feed",
-        "has_content": true
-    },
-    {
         "name": "lcamtuf's thing",
         "type": "rss",
         "category": "vulnerability_research",
