@@ -89,6 +89,16 @@
         "has_content": true
     },
     {
+        "name": "ZDI",
+        "type": "rss",
+        "category": "security_news",
+        "tags": [
+	    "news"
+	],
+        "src": "https://www.zerodayinitiative.com/blog/?format=rss",
+        "has_content": true
+    },
+    {
         "name": "The Hacker News",
         "type": "rss",
         "category": "security_news",
@@ -97,17 +107,6 @@
             "ransomware"
         ],
         "src": "https://feeds.feedburner.com/TheHackersNews",
-        "has_content": true
-    },
-    {
-        "name": "Trend Micro",
-        "type": "rss",
-        "category": "security_news",
-        "tags": [
-            "vendor",
-            "headlines"
-        ],
-        "src": "http://feeds.trendmicro.com/TrendMicroSimplySecurity",
         "has_content": true
     },
     {
