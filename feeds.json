@@ -1843,18 +1843,6 @@
         "has_content": true
     },
     {
-        "name": "Shells.Systems",
-        "type": "rss",
-        "category": "vulnerability_research",
-        "tags": [
-            "vulnerability-research",
-            "research",
-            "blog"
-        ],
-        "src": "https://shells.systems/feed/",
-        "has_content": true
-    },
-    {
         "name": "shellsharks All Content",
         "type": "rss",
         "category": "vulnerability_research",
